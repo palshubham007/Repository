@@ -30,3 +30,10 @@ df.describe()
 sns.barplot(x="Item", y="Popularity_Score", data=df, color="#83F09E")
 plt.title("Item's Popularity Score in 2025")
 plt.xticks(rotation=90)
+
+# Type Categories Plot
+sns.countplot(x="Type", data=df, color="#F399E1")
+plt.title("Type Categories")
+plt.grid(True)
+plt.tight_layout()
+plt.show()
