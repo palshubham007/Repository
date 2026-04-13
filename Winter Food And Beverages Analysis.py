@@ -37,3 +37,10 @@ plt.title("Type Categories")
 plt.grid(True)
 plt.tight_layout()
 plt.show()
+
+# Rating Count on Origin Plot
+sns.barplot(x="Origin", y="Rating", data=df, color="#99ECF3")
+plt.tight_layout()
+plt.title("Rating Count on Origin")
+plt.grid(True)
+plt.xticks(rotation=90)
