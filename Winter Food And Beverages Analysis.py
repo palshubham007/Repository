@@ -8,3 +8,7 @@ import seaborn as sns
 # Load the Dataset 
 df = pd.read_csv("Winter_Food_and_Beverages.csv")
 print(df)
+
+# EDA (Exploratory Data Analysis)
+print("Shape :", df.shape)
+df.info()
