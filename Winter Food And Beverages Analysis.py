@@ -15,3 +15,8 @@ df.info()
 
 # Checking Missing Value
 df.isnull().sum()
+
+# Fill the Missing Value by Fillna
+df["Calories"].fillna(df["Calories"].mean())
+
+df["Rating"].fillna(df["Rating"].mean())
