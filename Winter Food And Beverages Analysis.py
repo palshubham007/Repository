@@ -20,3 +20,6 @@ df.isnull().sum()
 df["Calories"].fillna(df["Calories"].mean())
 
 df["Rating"].fillna(df["Rating"].mean())
+
+# Descritive Statstics
+df.describe()
