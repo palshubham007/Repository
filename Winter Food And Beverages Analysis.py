@@ -23,3 +23,5 @@ df["Rating"].fillna(df["Rating"].mean())
 
 # Descritive Statstics
 df.describe()
+
+# Data Visualization Start
