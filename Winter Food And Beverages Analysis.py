@@ -25,3 +25,8 @@ df["Rating"].fillna(df["Rating"].mean())
 df.describe()
 
 # Data Visualization Start
+
+# Item's Popularity Score in 2025 Bar
+sns.barplot(x="Item", y="Popularity_Score", data=df, color="#83F09E")
+plt.title("Item's Popularity Score in 2025")
+plt.xticks(rotation=90)
