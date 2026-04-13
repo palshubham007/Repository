@@ -12,3 +12,6 @@ print(df)
 # EDA (Exploratory Data Analysis)
 print("Shape :", df.shape)
 df.info()
+
+# Checking Missing Value
+df.isnull().sum()
